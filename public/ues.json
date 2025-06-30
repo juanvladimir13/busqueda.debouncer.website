@@ -1,0 +1,557 @@
+[
+  {
+    "ue": "12 DE ABRIL",
+    "mesa": "MESA #4",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "12 DE JULIO",
+    "mesa": "MESA #4",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "16 DE JULIO",
+    "mesa": "MESA #4",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "16 DE MARZO",
+    "mesa": "MESA #4",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "17 DE AGOSTO",
+    "mesa": "MESA #4",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "1RO DE MARZO",
+    "mesa": "MESA #4",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "2 DE AGOSTO",
+    "mesa": "MESA #4",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "24 DE FEBRERO",
+    "mesa": "MESA #4",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "25 DE MAYO",
+    "mesa": "MESA #4",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "26 DE AGOSTO",
+    "mesa": "MESA #1",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "27 DE ABRIL",
+    "mesa": "MESA #4",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "4 DE MARZO",
+    "mesa": "MESA #2",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "5 DE JUNIO",
+    "mesa": "MESA #2",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "6 DE JUNIO",
+    "mesa": "MESA #5",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "9 DE ABRIL",
+    "mesa": "MESA #5",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "AREA 4",
+    "mesa": "MESA #5",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "BELEN",
+    "mesa": "MESA #2",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "C.E.A. MARCELO QUIROGA SANTA CRUZ B",
+    "mesa": "MESA #9",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "CAINE",
+    "mesa": "MESA #1",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "CARLOS MEDINACELLI",
+    "mesa": "MESA #5",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "CNL. CIRO MEALLA",
+    "mesa": "MESA #5",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "CNL. CIRO MEALLA A",
+    "mesa": "MESA #5",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "CORNELIO SAAVEDRA A",
+    "mesa": "MESA #2",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "CRISTO LA RESPUESTA",
+    "mesa": "MESA #5",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "DARIO MAYSER",
+    "mesa": "MESA #5",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "DIR. DISTRITAL S-J",
+    "mesa": "MESA #5",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "DISAVI PORVENIR",
+    "mesa": "MESA #3",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "EDUARDO AVAROA A",
+    "mesa": "MESA #5",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "EDUARDO AVAROA B",
+    "mesa": "MESA #5",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "EDUARDO AVAROA B",
+    "mesa": "MESA #6",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "EDUARDO AVAROA C",
+    "mesa": "MESA #6",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "EL LIMONAL",
+    "mesa": "MESA #6",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "EL PARAISO B",
+    "mesa": "MESA #6",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "EL PROGRESO",
+    "mesa": "MESA #6",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "ELIZARDO PEREZ",
+    "mesa": "MESA #6",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "ENRIQUE DE OSSO II",
+    "mesa": "MESA #6",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "ENRIQUE DE OSSO III",
+    "mesa": "MESA #6",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "ENRIQUE DE OSSO III",
+    "mesa": "MESA #7",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "ENRIQUE DE OSSO IV",
+    "mesa": "MESA #7",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "FLORIDA",
+    "mesa": "MESA #7",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "FRANZ TAMAYO",
+    "mesa": "MESA #7",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "GABRIEL RENE MORENO",
+    "mesa": "MESA #7",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "GRAL. JOSE DE SAN MARTIN",
+    "mesa": "MESA #7",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "GRAN CHACO",
+    "mesa": "MESA #3",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "GREGORIO LOPEZ M.",
+    "mesa": "MESA #7",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "GREGORIO LOPEZ MAMANI A",
+    "mesa": "MESA #7",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "GUALBERTO VILLAROEL A",
+    "mesa": "MESA #7",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "GUALBERTO VILLARROEL B",
+    "mesa": "MESA #7",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "GUILLERMO JORDAN",
+    "mesa": "MESA #7",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "GUILLERMO JORDAN",
+    "mesa": "MESA #8",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "INTERCULTURAL",
+    "mesa": "MESA #8",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "ISMAEL MONTES B",
+    "mesa": "MESA #8",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "JOSE DAVID BERRIOS",
+    "mesa": "MESA #8",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "JOSE LUIS CASTRO",
+    "mesa": "MESA #1",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "JUAN CARLOS BARRIENTOS PEREZ",
+    "mesa": "MESA #8",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "JUAN PABLO II A",
+    "mesa": "MESA #1",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "JUAN PABLO II B",
+    "mesa": "MESA #3",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "JUVENTUD LINARES",
+    "mesa": "MESA #2",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "LA ASUNTA",
+    "mesa": "MESA #8",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "LA PERLITA",
+    "mesa": "MESA #1",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "LAS PALMAS",
+    "mesa": "MESA #2",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "LOS OLIVOS",
+    "mesa": "MESA #2",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "LOS TRONCOS",
+    "mesa": "MESA #2",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "LUZ Y ESPERANZA S-J",
+    "mesa": "MESA #8",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "LUZ Y VERDAD",
+    "mesa": "MESA #9",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "MADRECITAS",
+    "mesa": "MESA #9",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "MARIA MAGDALENA POSTEL",
+    "mesa": "MESA #9",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "MAX FERNANDEZ ROJAS",
+    "mesa": "MESA #9",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "MCAL SUCRE",
+    "mesa": "MESA #3",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "MODULO TECNOLOGICO PRODUCTIVO BTH",
+    "mesa": "MESA #9",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "MONTE RICO A",
+    "mesa": "MESA #9",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "MONTE RICO B",
+    "mesa": "MESA #3",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "NACIONAL 4 CAÑADAS",
+    "mesa": "MESA #2",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "NOEL KEMPF MERCADO A",
+    "mesa": "MESA #9",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "NOEL KEMPF MERCADO B",
+    "mesa": "MESA #3",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "NUEVO AMANECER",
+    "mesa": "MESA #9",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "NUEVO PALMAR",
+    "mesa": "MESA #3",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "ORIENTAL",
+    "mesa": "MESA #9",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "PADRE LUCIANO RUDOL",
+    "mesa": "MESA #9",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "PADRE LUCIANO RUDOL",
+    "mesa": "MESA #10",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "PALESTINA",
+    "mesa": "MESA #2",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "PATUJU",
+    "mesa": "MESA #10",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "PATUJU B",
+    "mesa": "MESA #10",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "PEDRO DOMINGO MURILLO",
+    "mesa": "MESA #10",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "PERLA DEL ORIENTE",
+    "mesa": "MESA #2",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "PUERTO CESPEDES",
+    "mesa": "MESA #1",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "PUERTO PACAY",
+    "mesa": "MESA #10",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "RDO. LEO EICHENSER",
+    "mesa": "MESA #10",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "RIO CHICO",
+    "mesa": "MESA #10",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "SAGRADO CORAZON DE JESUS",
+    "mesa": "MESA #1",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "SAN ANDRES",
+    "mesa": "MESA #10",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "SAN ANTONIO",
+    "mesa": "MESA #3",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "SAN JOSE",
+    "mesa": "MESA #10",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "SAN JUAN DE BERLIN",
+    "mesa": "MESA #10",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "SAN LORENZO",
+    "mesa": "MESA #10",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "SAN MIGUEL DE FLORIDA",
+    "mesa": "MESA #1",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "SAN MIGUEL DE LOS ANGELES",
+    "mesa": "MESA #2",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "SAN SALVADOR",
+    "mesa": "MESA #10",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "SANTA ANA",
+    "mesa": "MESA #10",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "SANTA CLARA",
+    "mesa": "MESA #3",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "SANTA CLARA",
+    "mesa": "MESA #10",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "SEBASTIAN PAGADOR",
+    "mesa": "MESA #3",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "SIMON BOLIVAR",
+    "mesa": "MESA #3",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "SIMON BOLIVAR I",
+    "mesa": "MESA #3",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "SIMON BOLIVAR II",
+    "mesa": "MESA #3",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "SIMON RODRIGUEZ CARREÑO",
+    "mesa": "MESA #3",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "SUEGAY",
+    "mesa": "MESA #1",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "VILLA ARANCIBIA",
+    "mesa": "MESA #3",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "VILLA COTOCA",
+    "mesa": "MESA #3",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "VILLA IMPERIAL NRO 36",
+    "mesa": "MESA #3",
+    "lugar": "COLISEO MUNICIPAL"
+  },
+  {
+    "ue": "VILLA MENDEZ",
+    "mesa": "MESA #3",
+    "lugar": "COLISEO MUNICIPAL"
+  }
+]

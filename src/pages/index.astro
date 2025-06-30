@@ -1,0 +1,86 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="AMAR">
+  <header>
+    <h2 class="amar-title" style="margin-top: 15px;">AMAR</h2>
+    <img src="logo.png" height="150px" alt="" srcset="" />
+    <p class="amar-subtitle">ALIANZA DEL MAGISTERIO RURAL</p>
+  </header>
+
+  <section id="propuestas">
+    <a href="/propuesta1.jpeg" download="propuesta1.jpeg" target="_blank">Ver Propuesta 1</a>
+    <a href="/propuesta2.jpeg" download="propuesta2.jpeg" target="_blank">Ver Propuesta 2</a>
+  </section>
+
+  <h3 class="title">CONSULTA<br />LUGAR DE VOTACION</h3>
+  <div class="input-group">
+    <input type="text" id="ue-input" placeholder="Nombre de U. E." required />
+  </div>
+
+  <ul id="ue-container"></ul>
+
+  <p class="amar-button">VOTA POR AMAR</p>
+  <section id="candidatos">
+    <h5>Lic. Juan C. Alonzo M.</h5>
+    <p>STRIO. EJECUTIVO</p>
+    <h5>Lic. Pablo Vargas Duran</h5>
+    <p>STRIO. DE RELACIONES</p>
+  </section>
+</BaseLayout>
+<script>
+  let database = [];
+  document.addEventListener("DOMContentLoaded", () => {
+    const $oupUE = document.getElementById("ue-container");
+
+    const buscar = (ue: string) => {
+      const ueData = ue.trim().toLocaleUpperCase();
+      if (!ueData) {
+        return;
+      }
+
+      const coincidencias = database.filter((item) => item.ue.includes(ueData));
+      $oupUE.innerHTML = "";
+      let itemsHTML = "";
+      coincidencias.forEach((item) => {
+        itemsHTML += `<li>
+      <span class="ue-name">${item.ue}</span>
+      <span class="ue-mesa">${item.mesa}</span>
+    </li>`;
+      });
+      $oupUE.innerHTML = itemsHTML;
+    };
+
+    const debounce = (fn, delay) => {
+      let timer;
+      return function (...args) {
+        clearTimeout(timer);
+        timer = setTimeout(() => fn.apply(this, args), delay);
+      };
+    };
+
+    const buscarDebounce = debounce(buscar, 500);
+
+    const $inpUE = document.getElementById("ue-input");
+    $inpUE?.addEventListener("input", (evt) => {
+      const value = evt.target.value;
+      buscarDebounce(value);
+    });
+
+    fetch("/ues.json")
+      .then((response) => response.json())
+      .then((data) => {
+        if (!localStorage.getItem("ues-2025")) {
+          localStorage.setItem("ues-2025", JSON.stringify(data));
+          database = [...data];
+        } else {
+          const dataStr = localStorage.getItem("ues-2025");
+          database = JSON.parse(dataStr);
+        }
+      })
+      .catch((error) => {
+        console.error("Error al leer el archivo JSON:", error);
+      });
+  });
+</script>
